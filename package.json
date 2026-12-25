@@ -1,0 +1,13 @@
+{
+  "name": "pi-session-handoff",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automatic session handoff for Pi Coding Agent",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/session-handoff.test.mjs"
+  },
+  "pi": {
+    "extensions": ["./extensions/session-handoff.ts"]
+  }
+}
